@@ -40,7 +40,13 @@
 
 🏅 **Legacy modernisation**: led the move of PowerBuilder leasing platforms to Angular and Java Spring Boot across 4 product lines
 
-🏅 **Awards at NetSol**: 2x Team of the Month, Performance Excellence Award, Level-1 Superstar Award
+## 🏅 Professional Awards & Recognition
+
+🥇 **Performance Excellence Award** - NETSOL Technologies
+
+🥇 **Level-1 Superstar Award** - NETSOL Technologies
+
+🥇 **Team of the Month (2x)** - NETSOL Technologies
 
 ## 💼 Professional Experience
 
@@ -60,6 +66,44 @@
 
 ### 🚀 Side Venture
 - **Co-Founder** – TreadHives (2024 – Present)
+
+## 💻 My Development Philosophy
+
+```typescript
+class MuhammadAhmad {
+  readonly role = "CTO | Software Architect | Engineering Head";
+  readonly experience = 15;
+  readonly expertise = [
+    "TypeScript", "Node.js", "React", "Angular", "Python",
+    "Microservices", "Domain-Driven Design", "Applied AI (LLMs, RAG, MCP)"
+  ];
+  readonly domains = [
+    "Telecom", "Banking", "Leasing & Asset Finance", "E-commerce & Payments", "AI/ML"
+  ];
+  readonly passion = "Building AI products that keep working after launch";
+  readonly motto = "Lead from close to the code";
+
+  getApproach(): string {
+    return "Small releases, clean code, tests first, and decisions written down";
+  }
+
+  canShip(feature: string): boolean {
+    return feature.length > 0 && this.hasTests(feature) && this.hasRollbackPlan(feature);
+  }
+}
+```
+
+## 🌍 Global Experience
+
+- 🇨🇦 **Canada** - ML Arteka, delivering for one of Canada's largest telecom providers and a Canadian bank
+- 🇺🇸 **USA** - Running Node.js services in production for a US leasing client
+- 🇦🇪 **UAE** - Smonte Technologies, a UAE-based, VC-backed startup
+- 🇨🇳 **China** - On-site installation, support and client training in Nanjing and Shanghai
+- 🇮🇩 **Indonesia** - On-site support and client training in Jakarta
+- 🇦🇺 **Australia** - On-site client support for NETSOL leasing platforms
+- 🇵🇰 **Pakistan** - Leading engineering teams at NETSOL Technologies and ML Arteka
+
+**Languages:** English (Professional), Urdu (Native)
 
 ## 🛠️ Tech Stack & Expertise
 
@@ -128,7 +172,7 @@
 - 🛡️ Guardrails before results reach users
 - ⚡ Running in production at 99.9% uptime
 
-### 📄 KALAI Document AI
+### 📄 Enterprise Document AI
 **Document AI that businesses use every day**
 - 🧠 OpenAI API with a document model whose prompts I wrote and tuned
 - 📬 Event processing on AWS SQS, chosen after comparing it with Kafka
