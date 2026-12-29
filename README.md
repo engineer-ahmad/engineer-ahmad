@@ -1,7 +1,7 @@
 # Hi there! 👋 I'm Muhammad Ahmad
 
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=1F6FEB&center=true&vCenter=true&width=650&lines=Solution+Architect+%7C+Forward+Deployed+Engineer;12%2B+Years+Building+Production+Systems;Node.js+%7C+TypeScript+%7C+React+%7C+Angular+%7C+Python;Applied+AI%3A+LLMs%2C+RAG%2C+MCP+and+Agents;Engineering+Lead+for+Teams+of+5+to+30%2B" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=1F6FEB&center=true&vCenter=true&width=650&lines=CTO+%7C+Software+Architect+%7C+Engineering+Head;15+Years+of+Experience;Led+Teams+of+30%2B+Engineers+and+Managers;Applied+AI%3A+LLMs%2C+RAG%2C+MCP+and+Agents;Node.js+%7C+TypeScript+%7C+React+%7C+Python" alt="Typing SVG" />
 </div>
 
 <div align="center">
@@ -10,9 +10,11 @@
 
 ## 🚀 About Me
 
-🏢 **Solution Architect / Forward Deployed Engineer** at ML Arteka (Canada)
+🏢 **Chief Technology Officer (CTO)** at ML Arteka (Canada) and **Co-Founder** of TreadHives
 
-💼 **12+ years** building and running production systems, with **11+ years in lead roles**
+💼 **15 years** in software engineering, with **11+ years in lead roles** up to CTO and engineering head
+
+🧭 **Technology leadership**: technology strategy, architecture, hiring, and leading managers as well as engineers
 
 🧩 **Full-stack and architecture**: microservices, event-driven design and Domain-Driven Design on AWS and Azure
 
@@ -20,13 +22,13 @@
 
 ⚡ **Performance**: cut API response times by 40% with PostgreSQL tuning and Redis caching
 
-👥 **Leadership**: led teams of 5 to 30+ engineers, hiring, coaching and running delivery with product
+👥 **Engineering leadership**: led teams of 5 to 30+ people across development, QA, business analysis and DevOps, with hiring, coaching and performance reviews
 
 🌍 **Worked with clients** in Canada, the USA, China, Indonesia and Australia
 
 📧 **Contact:** muhammadahmad2910@gmail.com | 💼 [LinkedIn](https://linkedin.com/in/muhammad-ahmad-fullstack)
 
-> *"I like building things myself, and I care about clean code that keeps working after launch."*
+> *"I lead from close to the code. I set the direction, build strong teams, and still care about clean software that keeps working after launch."*
 
 ## 🎖️ Highlights
 
@@ -42,15 +44,16 @@
 
 ## 💼 Professional Experience
 
-### 🏢 Current Role
-**Solution Architect / Forward Deployed Engineer** at ML Arteka, Canada (Aug 2023 – Present)
-- 🎯 Designing and building AI and web platforms for enterprise clients, including telecom and banking
-- 🤖 Shipping LLM, RAG and document AI features with evaluation and guardrails
-- 👥 Leading two internal teams and staying hands-on in code reviews and pairing
+### 🏢 Most Recent Role
+**Chief Technology Officer (CTO)** at ML Arteka, Canada (Aug 2023 – Nov 2026)
+- 🧭 Owned technology direction and architecture for AI and web platforms for enterprise clients, including telecom and banking
+- 👥 Led engineering teams, hiring and delivery, while staying hands-on in code reviews and pairing
+- 🤖 Took LLM, RAG and document AI products to production with evaluation and guardrails
+- ⚡ Moved releases to continuous delivery and brought AI-assisted development into the team
 
 ### 🏗️ Previous Roles
-- **System Analyst** – NetSol Technologies (Jan 2022 – Mar 2025)
-- **Principal Software Engineer** – NetSol Technologies (Jan 2019 – Dec 2021)
+- **System Analyst / Engineering Lead** – NetSol Technologies (Jan 2022 – Mar 2025), leading 30+ people across 3–4 projects
+- **Principal Software Engineer / Team Lead** – NetSol Technologies (Jan 2019 – Dec 2021), leading 10+ engineers
 - **Senior Software Engineer** – NetSol Technologies (Mar 2015 – Dec 2018)
 - **Software Engineer** – Smonte Technologies, UAE (Mar 2014 – Mar 2015)
 - **Associate Software Engineer** – 92 SoftTech (Oct 2011 – Mar 2014)
@@ -145,21 +148,23 @@
 
 🎓 **BS (Hons.) in Software Engineering** (2007 – 2011)
 
-📜 **Microsoft Certified: Azure AI Engineer Associate (AI-102)**, in progress
+📜 **Microsoft Azure AI Engineer (AI-102) Professional Certificate** – Coursera, completed
 
-📜 **Project Management Professional (PMP)**, in preparation
+📜 **PMP Exam Prep / Project Management Certificate** – Coursera, completed
 
 ## 📊 GitHub Analytics
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=engineer-ahmad&show_icons=true&theme=react&include_all_commits=true&count_private=true&hide_border=true"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=engineer-ahmad&layout=compact&langs_count=8&theme=react&hide_border=true"/>
+<img src="./profile-summary-card-output/github/0-profile-details.svg" />
+
+<img height="180em" src="./profile-summary-card-output/github/3-stats.svg" />
+<img height="180em" src="./profile-summary-card-output/github/2-most-commit-language.svg" />
 
 </div>
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=engineer-ahmad&theme=react&hide_border=true" alt="GitHub Streak Stats" />
+  <img src="https://streak-stats.demolab.com/?user=engineer-ahmad&theme=react&hide_border=true" alt="GitHub Streak Stats" />
 </div>
 
 <div align="center">
