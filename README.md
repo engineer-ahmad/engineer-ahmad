@@ -10,9 +10,9 @@
 
 ## 🚀 About Me
 
-🏢 **Chief Technology Officer (CTO)** at ML Arteka (Canada) and **Co-Founder** of TreadHives
+🏢 **Solution Architect** at ML Arteka (Canada) and **Co-Founder** of TreadHives
 
-💼 **15 years** in software engineering, with **11+ years in lead roles** up to CTO and engineering head
+💼 **15 years** in software engineering, with **12+ years in lead roles** up to CTO and engineering head
 
 🧭 **Technology leadership**: technology strategy, architecture, hiring, and leading managers as well as engineers
 
@@ -20,7 +20,7 @@
 
 🤖 **Applied AI**: LLM and RAG features, document AI, MCP servers and agent workflows taken to production
 
-⚡ **Performance**: cut API response times by 40% with PostgreSQL tuning and Redis caching
+🎯 **Performance & Delivery Expert** - Achieved measurable results (API response times -40%, releases bi-weekly → continuous delivery, post-release defects -35%, 99.9% uptime)
 
 👥 **Engineering leadership**: led teams of 5 to 30+ people across development, QA, business analysis and DevOps, with hiring, coaching and performance reviews
 
@@ -34,7 +34,7 @@
 
 🏅 **Telecom AI**: built LLM and RAG features for one of Canada's largest telecom providers, with evaluation and guardrails
 
-🏅 **Faster delivery**: brought Claude Code and Cursor into the team with clear review rules, and a 12-month build went live in about four
+🏅 **AI-assisted delivery**: brought Claude Code and Cursor into the team with spec-driven development and clear review rules, so features ship faster without lowering quality
 
 🏅 **Continuous delivery**: moved releases from every two weeks to continuous delivery with GitHub Actions, tests and SonarQube
 
@@ -51,16 +51,17 @@
 ## 💼 Professional Experience
 
 ### 🏢 Most Recent Role
-**Chief Technology Officer (CTO)** at ML Arteka, Canada (Aug 2023 – Nov 2026)
-- 🧭 Owned technology direction and architecture for AI and web platforms for enterprise clients, including telecom and banking
+**Solution Architect** at ML Arteka, Canada (Aug 2023 – Nov 2026)
+- 🧭 Owned solution architecture and technical direction for AI and web platforms for enterprise clients, including telecom and banking
 - 👥 Led engineering teams, hiring and delivery, while staying hands-on in code reviews and pairing
 - 🤖 Took LLM, RAG and document AI products to production with evaluation and guardrails
 - ⚡ Moved releases to continuous delivery and brought AI-assisted development into the team
 
 ### 🏗️ Previous Roles
+- **Technical Lead, Digital Platforms (Consultant)** – Rogers Communications, Canada (Aug 2023 – Aug 2025)
 - **System Analyst / Engineering Lead** – NetSol Technologies (Jan 2022 – Mar 2025), leading 30+ people across 3–4 projects
 - **Principal Software Engineer / Team Lead** – NetSol Technologies (Jan 2019 – Dec 2021), leading 10+ engineers
-- **Senior Software Engineer** – NetSol Technologies (Mar 2015 – Dec 2018)
+- **Senior Software Engineer / Team Lead** – NetSol Technologies (Mar 2015 – Dec 2018)
 - **Software Engineer** – Smonte Technologies, UAE (Mar 2014 – Mar 2015)
 - **Associate Software Engineer** – 92 SoftTech (Oct 2011 – Mar 2014)
 
@@ -95,7 +96,7 @@ class MuhammadAhmad {
 
 ## 🌍 Global Experience
 
-- 🇨🇦 **Canada** - ML Arteka, delivering for one of Canada's largest telecom providers and a Canadian bank
+- 🇨🇦 **Canada** - Rogers Communications and ML Arteka, delivering for telecom and banking
 - 🇺🇸 **USA** - Running Node.js services in production for a US leasing client
 - 🇦🇪 **UAE** - Smonte Technologies, a UAE-based, VC-backed startup
 - 🇨🇳 **China** - On-site installation, support and client training in Nanjing and Shanghai
