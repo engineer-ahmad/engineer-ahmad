@@ -1,11 +1,11 @@
-# 👋 I'm Muhammad Ahmad, Solution Architect & Engineering Head
+# 👋 Hi, I'm Muhammad Ahmad
 
 <div align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=1F6FEB&center=true&vCenter=true&width=650&lines=Solution+Architect+%7C+Engineering+Head+%7C+Applied+AI;15+Years+of+Experience;Led+Teams+of+30%2B+Engineers+and+Managers;Applied+AI%3A+LLMs%2C+RAG%2C+MCP+and+Agents;Node.js+%7C+TypeScript+%7C+React+%7C+Python" alt="Typing SVG" />
 </div>
 
 <div align="center">
-  <img src="./banner.svg" width="100%" alt="Muhammad Ahmad, Solution Architect and Engineering Head"/>
+  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="400"/>
 </div>
 
 ## 🚀 About Me
