@@ -196,6 +196,14 @@ class MuhammadAhmad {
 
 📜 **PMP Exam Prep / Project Management Certificate** – Coursera, completed
 
+📜 **AI Fundamentals with Claude** – Advancing Women in Tech (Oct 2026)
+
+📜 **Cybersecurity** – BambooHR (Nov 2026)
+
+📜 **Diversity and Inclusion in the Workplace (Global edition)** – BambooHR (Nov 2026)
+
+📜 **CCNA (Routing & Switching)** – University of Engineering and Technology, Lahore (Feb 2014)
+
 ## 📊 GitHub Analytics
 
 <div align="center">
